@@ -1,14 +1,11 @@
-> **LEGAL PLACEHOLDER — REQUIRES COUNSEL APPROVAL**  
-> This page is published for Marketplace packaging readiness. Bracketed fields and scaffold text must be replaced by legal counsel before treating this as a binding customer policy.
-
----
 # Support Policy — Data Sentinel
 
-**Vendor:** [YOUR COMPANY NAME]  
+**Vendor:** Info Services  
 **Product:** Data Sentinel  
-**Effective date:** [DATE]
+**Effective date:** 2026-07-21  
+**Website:** https://www.infoservices.com/
 
-> **Placeholder:** Replace with official support tiers before Marketplace listing.
+> **Product draft:** Prepared for Marketplace packaging. SLA targets below are operational goals, not contractual guarantees unless stated in a separate agreement.
 
 ---
 
@@ -22,9 +19,8 @@ This policy describes support for Data Sentinel installed from Databricks Market
 
 | Channel | Contact | Hours |
 |---------|---------|-------|
-| Email | support@[YOUR-DOMAIN].com | [Business hours / 24×5] |
-| Documentation | [DOC URL] | 24×7 self-service |
-| Severity 1 escalation | [PHONE / PORTAL] | [As contracted] |
+| Email | gokulakrishnan@infoservices.com | **10:00–17:00 IST**, business days |
+| Documentation | https://gokulakrishnan-info.github.io/data-sentinel-docs/ | 24×7 self-service |
 
 ---
 
@@ -39,12 +35,14 @@ This policy describes support for Data Sentinel installed from Databricks Market
 
 ## 4. Customer prerequisites for support
 
-Customer agrees to provide:
+Please include:
 
 - Databricks workspace region (not tokens)
-- App version / bundle target
+- App version (About panel)
 - Description, screenshots, relevant logs (redacted)
-- Confirmation of `/ready` and Setup completion
+- Whether Setup Wizard is complete
+
+**Never send:** PATs, OBO tokens, client secrets, or customer data samples.
 
 ---
 
@@ -53,29 +51,30 @@ Customer agrees to provide:
 Support does not include:
 
 - Databricks platform outages (escalate to Databricks)
-- Customer UC permission design (consulting — separate SOW)
-- Custom code modifications by customer
-- Issues caused by unsupported configuration (e.g., `DISABLE_AUTH=true` in production)
+- Customer UC permission design as consulting (separate engagement)
+- Custom code modifications by the customer
+- Unsupported configurations
 
 ---
 
-## 6. SLA (placeholder)
+## 6. Response targets (operational)
 
-| Severity | Definition | Target response |
-|----------|------------|-----------------|
-| S1 — Down | App unusable for all users | [4 business hours] |
-| S2 — Major | Critical feature impaired | [1 business day] |
-| S3 — Minor | Workaround available | [3 business days] |
-| S4 — Question | How-to | [5 business days] |
+| Severity | Definition | Target response (within support hours) |
+|----------|------------|----------------------------------------|
+| S1 — Down | App unusable for all users | Same business day |
+| S2 — Major | Critical feature impaired | 1 business day |
+| S3 — Minor | Workaround available | 3 business days |
+| S4 — Question | How-to | 5 business days |
 
 ---
 
 ## 7. Updates & patches
 
-Security patches and bug fixes delivered via Marketplace App updates. Customers responsible for applying bundle deploy per [Upgrade Guide](../guides/UPGRADE_GUIDE.md).
+Security patches and bug fixes are delivered via App updates. Customers are responsible for deploying updates in their workspace.
 
 ---
 
 ## 8. Contact
 
-support@[YOUR-DOMAIN].com
+**gokulakrishnan@infoservices.com**  
+Info Services — Detroit (HQ), United States

@@ -1,16 +1,12 @@
-> **LEGAL PLACEHOLDER — REQUIRES COUNSEL APPROVAL**  
-> This page is published for Marketplace packaging readiness. Bracketed fields and scaffold text must be replaced by legal counsel before treating this as a binding customer policy.
-
----
 PROPRIETARY SOFTWARE LICENSE
 
 Data Sentinel
-Copyright (c) 2026 [YOUR COMPANY NAME]. All rights reserved.
+Copyright (c) 2026 Info Services. All rights reserved.
 
 IMPORTANT: READ CAREFULLY BEFORE INSTALLING OR USING THIS SOFTWARE.
 
 This software and associated documentation files (the "Software") are proprietary
-to [YOUR COMPANY NAME] ("Licensor") and are licensed, not sold, to the customer
+to Info Services ("Licensor") and are licensed, not sold, to the customer
 ("Licensee") under the terms of the Databricks Marketplace agreement and the
 Data Sentinel Terms & Conditions.
 
@@ -32,8 +28,11 @@ Data Sentinel Terms & Conditions.
    THE SOFTWARE IS PROVIDED "AS IS" WITHOUT WARRANTY OF ANY KIND. SEE TERMS.
 
 5. CONTACT
-   [YOUR COMPANY NAME]
-   [ADDRESS]
-   legal@[YOUR-DOMAIN].com
+   Info Services
+   Detroit (HQ), United States
+   https://www.infoservices.com/
+   gokulakrishnan@infoservices.com
 
-Replace bracketed placeholders before Marketplace submission.
+This LICENSE is a product draft for Marketplace packaging. Info Services may
+revise contact details or legal terms; confirm with company counsel before
+relying on this text as final legal advice.
