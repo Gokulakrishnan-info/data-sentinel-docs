@@ -11,24 +11,24 @@ Data Sentinel is a **Databricks Native App**. Install from Marketplace, open fro
 
 | Guide | Audience | Description |
 |-------|----------|-------------|
-| [Quick Start](quick-start.md) | All users | ~15-minute path after install |
-| [Installation Guide](installation.md) | Admins / reviewers | Marketplace install and first-run flow |
-| [Administration Guide](administration.md) | Admins | Scopes, UC GRANTs, Access Management, day-2 |
-| [FAQ](faq.md) | All users | Common questions |
-| [Support](support.md) | Customers / support | How to get help |
+| [Quick Start](/quick-start.md) | All users | ~15-minute path after install |
+| [Installation Guide](/installation.md) | Admins / reviewers | Marketplace install and first-run flow |
+| [Administration Guide](/administration.md) | Admins | Scopes, UC GRANTs, Access Management, day-2 |
+| [FAQ](/faq.md) | All users | Common questions |
+| [Support](/support.md) | Customers / support | How to get help |
 
 ---
 
 ## Legal
 
-> Documents below are **scaffolds pending legal counsel approval**. Do not treat them as final customer contracts until counsel signs off.
+> Documents below are product drafts for Marketplace packaging. Confirm with counsel before treating as final contracts.
 
 | Document | Link |
 |----------|------|
-| Privacy Policy | [legal/privacy.md](legal/privacy.md) |
-| Terms of Service | [legal/terms.md](legal/terms.md) |
-| Support Policy | [legal/support-policy.md](legal/support-policy.md) |
-| Software License | [legal/license.md](legal/license.md) |
+| Privacy Policy | [legal/privacy.md](/legal/privacy.md) |
+| Terms of Service | [legal/terms.md](/legal/terms.md) |
+| Support Policy | [legal/support-policy.md](/legal/support-policy.md) |
+| Software License | [legal/license.md](/legal/license.md) |
 
 ---
 

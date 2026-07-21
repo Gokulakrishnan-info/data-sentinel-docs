@@ -47,7 +47,9 @@
         loadSidebar: true,
         subMaxLevel: 2,
         auto2top: true,
-        relativePath: true,
+        // false: sidebar links resolve from site root (fixes 404 after visiting /legal/*)
+        relativePath: false,
+        notFoundPage: true,
         search: {
           placeholder: "Search docs",
           noData: "No results",
